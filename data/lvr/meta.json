@@ -1,13 +1,13 @@
 {
- "synced": "2026-11-30 23:07",
- "release": "115/11/21",
+ "synced": "2026-12-01 18:18",
+ "release": "115/12/01",
  "seasons": [
   "115S3",
   "115S2"
  ],
- "cutoff": 1150530,
- "newA": 344,
- "newB": 13,
+ "cutoff": 1150601,
+ "newA": 306,
+ "newB": 36,
  "years": [
   115,
   114,
@@ -32,58 +32,58 @@
  "summary": [
   {
    "d": "沙鹿",
-   "countA": 277,
-   "countB": 66,
-   "bld": 27.8,
-   "bldN": 61,
-   "house": 31.1,
-   "houseN": 35,
+   "countA": 299,
+   "countB": 64,
+   "bld": 27.9,
+   "bldN": 68,
+   "house": 31.2,
+   "houseN": 34,
    "pre": 33.1,
-   "preN": 53
+   "preN": 51
   },
   {
    "d": "梧棲",
-   "countA": 185,
-   "countB": 67,
-   "bld": 20.7,
-   "bldN": 97,
-   "house": 27.6,
-   "houseN": 19,
+   "countA": 201,
+   "countB": 66,
+   "bld": 20.6,
+   "bldN": 102,
+   "house": 27.4,
+   "houseN": 21,
    "pre": 25.2,
-   "preN": 54
+   "preN": 53
   },
   {
    "d": "清水",
-   "countA": 118,
-   "countB": 14,
-   "bld": 19.4,
-   "bldN": 31,
+   "countA": 140,
+   "countB": 15,
+   "bld": 19.5,
+   "bldN": 39,
    "house": 25.5,
-   "houseN": 7,
+   "houseN": 11,
    "pre": 28.9,
    "preN": 7
   },
   {
    "d": "龍井",
-   "countA": 202,
+   "countA": 223,
    "countB": 20,
-   "bld": 30.8,
-   "bldN": 39,
-   "house": 23.9,
-   "houseN": 13,
+   "bld": 31.8,
+   "bldN": 40,
+   "house": 24.2,
+   "houseN": 17,
    "pre": 28.2,
    "preN": 16
   },
   {
    "d": "西屯",
-   "countA": 872,
-   "countB": 353,
+   "countA": 948,
+   "countB": 383,
    "bld": 36.9,
-   "bldN": 435,
-   "house": 43.4,
-   "houseN": 25,
-   "pre": 74.8,
-   "preN": 301
+   "bldN": 475,
+   "house": 43.5,
+   "houseN": 26,
+   "pre": 75.6,
+   "preN": 326
   }
  ],
  "source": "內政部不動產交易實價查詢服務網（開放資料）"
