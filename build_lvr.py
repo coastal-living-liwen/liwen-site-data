@@ -1,4 +1,4 @@
-"""內政部實價登錄開放資料 → 網站用的 JSON（沙鹿／梧棲／清水／龍井／西屯）
+"""內政部實價登錄開放資料 → 網站用的 JSON（沙鹿／梧棲／清水／龍井／大甲／西屯）
 
 資料來源：內政部不動產成交案件實際資訊資料供應系統（政府資料開放授權條款）
   季資料  https://plvr.land.moi.gov.tw/DownloadSeason?season=115S3&fileName=B_lvr_land_A.csv
@@ -33,7 +33,7 @@ import zipfile
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-DISTRICTS = ["沙鹿區", "梧棲區", "清水區", "龍井區", "西屯區"]
+DISTRICTS = ["沙鹿區", "梧棲區", "清水區", "龍井區", "大甲區", "西屯區"]
 MIN_YEAR = 104
 SEASON_URL = "https://plvr.land.moi.gov.tw/DownloadSeason?season={season}&fileName=B_lvr_land_{kind}.csv"
 CURRENT_URL = "https://plvr.land.moi.gov.tw/Download?fileName=B_lvr_land_{kind}.csv"

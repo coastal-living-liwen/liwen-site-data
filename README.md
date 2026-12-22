@@ -16,7 +16,8 @@
 | 檔案 | 做什麼 |
 |---|---|
 | `build_listings.py` | 抓有巢氏沙鹿屏西睦誠加盟店全店物件 → `data/listings.json` |
-| `build_lvr.py` | 抓內政部實價登錄（沙鹿、梧棲、清水、龍井、西屯）→ `data/lvr/` |
+| `build_lvr.py` | 抓內政部實價登錄（沙鹿、梧棲、清水、龍井、大甲、西屯）→ `data/lvr/` |
+| `build_videos.py` | 讀 YouTube 播放清單 → `data/videos.json`（清單、單支影片、自訂標題在 `videos_config.json`） |
 | `import_community.py` | 官網匯出的 Excel → `community_names.json`（門牌 → 社區簡稱） |
 | `community_names.json` | 社區簡稱對照表；build_lvr.py 每次都會依它替成屋標上 `cm` |
 | `.github/workflows/update.yml` | 排程設定 |

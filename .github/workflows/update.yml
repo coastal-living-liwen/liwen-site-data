@@ -26,6 +26,10 @@ jobs:
         if: always()
         run: python build_lvr.py --out data
 
+      - name: 更新 YouTube 影片清單
+        if: always()
+        run: python build_videos.py --out data
+
       - name: 有變動才存檔
         if: always()
         run: |
