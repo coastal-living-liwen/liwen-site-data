@@ -1,13 +1,13 @@
 {
- "synced": "2026-12-31 20:03",
- "release": "115/12/21",
+ "synced": "2027-01-01 10:20",
+ "release": "116/01/01",
  "seasons": [
-  "115S3",
-  "115S2"
+  "115S4",
+  "115S3"
  ],
- "cutoff": 1150631,
- "newA": 254,
- "newB": 37,
+ "cutoff": 1150701,
+ "newA": 216,
+ "newB": 23,
  "years": [
   115,
   114,
@@ -33,69 +33,69 @@
  "summary": [
   {
    "d": "沙鹿",
-   "countA": 281,
-   "countB": 65,
-   "bld": 27.4,
-   "bldN": 59,
-   "house": 31.1,
-   "houseN": 34,
+   "countA": 303,
+   "countB": 70,
+   "bld": 27.8,
+   "bldN": 68,
+   "house": 31.7,
+   "houseN": 36,
    "pre": 34.5,
-   "preN": 47
+   "preN": 51
   },
   {
    "d": "梧棲",
-   "countA": 162,
-   "countB": 56,
-   "bld": 20.3,
-   "bldN": 79,
-   "house": 26.9,
-   "houseN": 15,
-   "pre": 25.3,
-   "preN": 42
+   "countA": 195,
+   "countB": 63,
+   "bld": 20.4,
+   "bldN": 93,
+   "house": 27.5,
+   "houseN": 24,
+   "pre": 25.2,
+   "preN": 47
   },
   {
    "d": "清水",
-   "countA": 123,
-   "countB": 9,
-   "bld": 19.5,
-   "bldN": 37,
-   "house": 26.1,
-   "houseN": 10,
+   "countA": 186,
+   "countB": 14,
+   "bld": 19.4,
+   "bldN": 57,
+   "house": 26.8,
+   "houseN": 19,
    "pre": 28.0,
-   "preN": 3
+   "preN": 5
   },
   {
    "d": "龍井",
-   "countA": 197,
-   "countB": 19,
-   "bld": 32.7,
-   "bldN": 35,
+   "countA": 210,
+   "countB": 23,
+   "bld": 31.2,
+   "bldN": 40,
    "house": 25.1,
    "houseN": 15,
    "pre": 30.2,
-   "preN": 14
+   "preN": 18
   },
   {
    "d": "大甲",
-   "countA": 66,
-   "countB": 5,
-   "bld": 24.0,
-   "bldN": 5,
-   "house": 26.9,
-   "houseN": 3,
+   "countA": 175,
+   "countB": 7,
+   "bld": 22.8,
+   "bldN": 13,
+   "house": 21.1,
+   "houseN": 12,
    "pre": 30.3,
    "preN": 4
   },
   {
    "d": "西屯",
-   "countA": 831,
-   "countB": 358,
-   "bld": 36.9,
-   "bldN": 406,
-   "house": 43.4,
-   "houseN": 19,
+   "countA": 886,
+   "countB": 385,
+   "bld": 37.1,
+   "bldN": 431,
+   "house": 43.5,
+   "houseN": 20,
    "pre": 65.7,
-   "preN": 278
+   "preN": 294
   }
  ],
  "source": "內政部不動產交易實價查詢服務網（開放資料）"
