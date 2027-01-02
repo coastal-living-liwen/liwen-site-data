@@ -1,11 +1,11 @@
 {
- "synced": "2027-01-01 20:27",
+ "synced": "2027-01-02 10:20",
  "release": "116/01/01",
  "seasons": [
   "115S4",
   "115S3"
  ],
- "cutoff": 1150701,
+ "cutoff": 1150702,
  "newA": 216,
  "newB": 23,
  "years": [
@@ -33,8 +33,8 @@
  "summary": [
   {
    "d": "沙鹿",
-   "countA": 303,
-   "countB": 70,
+   "countA": 299,
+   "countB": 69,
    "bld": 27.8,
    "bldN": 68,
    "house": 31.7,
@@ -44,29 +44,29 @@
   },
   {
    "d": "梧棲",
-   "countA": 195,
-   "countB": 63,
+   "countA": 194,
+   "countB": 62,
    "bld": 20.4,
-   "bldN": 93,
+   "bldN": 92,
    "house": 27.5,
    "houseN": 24,
    "pre": 25.2,
-   "preN": 47
+   "preN": 46
   },
   {
    "d": "清水",
-   "countA": 186,
+   "countA": 181,
    "countB": 14,
    "bld": 19.4,
    "bldN": 57,
    "house": 26.8,
-   "houseN": 19,
+   "houseN": 17,
    "pre": 28.0,
    "preN": 5
   },
   {
    "d": "龍井",
-   "countA": 210,
+   "countA": 209,
    "countB": 23,
    "bld": 31.2,
    "bldN": 40,
@@ -88,12 +88,12 @@
   },
   {
    "d": "西屯",
-   "countA": 886,
-   "countB": 385,
-   "bld": 37.1,
-   "bldN": 431,
-   "house": 43.5,
-   "houseN": 20,
+   "countA": 879,
+   "countB": 383,
+   "bld": 37.2,
+   "bldN": 426,
+   "house": 43.4,
+   "houseN": 19,
    "pre": 65.7,
    "preN": 294
   }
